@@ -13,10 +13,10 @@
   "buildVariant": "release",
   "permissions": {
     "internet": true,
-    "camera": false,
-    "microphone": false,
+    "camera": true,
+    "microphone": true,
     "location": false,
-    "storage": false,
+    "storage": true,
     "notifications": true
   },
   "themeColor": "#000000",
@@ -44,7 +44,7 @@
   "iconPadding": 10,
   "iconShape": "circle",
   "isDraft": false,
-  "updatedAt": "2026-12-27T19:41:29.628Z",
+  "updatedAt": "2026-12-27T19:51:05.592Z",
   "repo": "",
   "branch": "",
   "folder": "",
